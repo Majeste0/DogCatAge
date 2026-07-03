@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Âge Réel — L'âge de ton chien ou chat en âge humain (selon la science)</title>
+  <meta name="description" content="Convertis l'âge de ton chien ou de ton chat en âge humain avec la vraie formule scientifique (méthylation ADN, UC San Diego 2020) — pas le mythe des 7 ans. Gratuit, instantané, sans inscription.">
+  <link rel="canonical" href="https://age-reel.app/">
+  <meta name="theme-color" content="#F5A524">
+
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/icons/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+
+  <link rel="preload" href="/assets/fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/style.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Âge Réel">
+  <meta property="og:title" content="Âge Réel — l'âge de ton animal en âge humain, selon la science">
+  <meta property="og:description" content="Le mythe « 1 an = 7 ans » est faux. Découvre l'âge réel de ton chien ou chat en 10 secondes.">
+  <meta property="og:url" content="https://age-reel.app/">
+  <meta property="og:image" content="https://age-reel.app/assets/icons/og-image.png">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Âge Réel — l'âge de ton animal en âge humain">
+  <meta name="twitter:description" content="Le mythe « 1 an = 7 ans » est faux. Découvre l'âge réel de ton chien ou chat.">
+  <meta name="twitter:image" content="https://age-reel.app/assets/icons/og-image.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Âge Réel",
+    "url": "https://age-reel.app/",
+    "description": "Calculateur d'âge chien et chat en âge humain, basé sur l'étude de méthylation ADN (UC San Diego, 2020) et les tables vétérinaires AAHA/AAFP.",
+    "applicationCategory": "UtilityApplication",
+    "operatingSystem": "Any",
+    "inLanguage": "fr",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Un an de chien est-il vraiment égal à 7 ans humains ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Non. Cette règle est un mythe sans fondement scientifique. En 2020, des chercheurs de l'UC San Diego ont montré, en comparant la méthylation de l'ADN du chien et de l'humain, que les chiens vieillissent très vite au début de leur vie puis de plus en plus lentement : un chien d'un an équivaut déjà à environ 31 ans humains, tandis qu'un chien de 4 ans équivaut à environ 53 ans." }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel âge a un chien de 3 ans en âge humain ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Un chien de 3 ans a environ 49 ans en âge humain selon la formule scientifique (16 × ln(3) + 31), très loin des 21 ans annoncés par le mythe des 7 ans." }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel âge a un chat de 2 ans en âge humain ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Un chat de 2 ans a environ 24 ans en âge humain selon les tables vétérinaires AAHA/AAFP. Ensuite, chaque année de chat supplémentaire ajoute environ 4 ans humains : un chat de 10 ans a ainsi environ 56 ans." }
+      },
+      {
+        "@type": "Question",
+        "name": "Le calcul est-il le même pour tous les chiens ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Presque. La formule ADN de référence a été établie sur des Labradors. Comme les grands chiens vieillissent plus vite après 5 ans, notre calculateur applique un correctif par gabarit : environ −10 % pour les petits chiens (< 10 kg), +10 % pour les grands (25–45 kg) et +20 % pour les géants (> 45 kg) sur les années au-delà de 5 ans." }
+      },
+      {
+        "@type": "Question",
+        "name": "Ce calculateur remplace-t-il un vétérinaire ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Non. C'est une estimation indicative basée sur des moyennes scientifiques. Chaque animal est unique : consultez votre vétérinaire pour un suivi personnalisé." }
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-species="dog">
+  <div class="container">
+
+    <header class="site-header">
+      <a class="brand" href="/"><span class="paw" aria-hidden="true">🐾</span><h1>Âge Réel</h1></a>
+      <p class="baseline">L'âge réel de ton animal, selon la science — pas selon le mythe.</p>
+    </header>
+
+    <main>
+      <div id="app">
+        <noscript>
+          <p class="nojs-note">Ce calculateur a besoin de JavaScript pour fonctionner en temps réel.
+          Pas de panique : le tableau de conversion complet est juste en dessous. 🐾</p>
+        </noscript>
+      </div>
+
+      <section class="explainer">
+        <h2>Pourquoi 1 an ≠ 7 ans ?</h2>
+        <p>La règle des « 7 ans » est un raccourci sans fondement. En 2020, des chercheurs de l'UC San Diego ont mesuré la <strong>méthylation de l'ADN</strong> — l'horloge biologique inscrite dans nos cellules — chez le chien et chez l'humain.</p>
+        <p>Résultat : les animaux vieillissent <strong>très vite au début</strong>, puis le rythme ralentit. Un chien d'un an n'est pas un enfant de 7 ans, mais déjà un jeune adulte. C'est une <strong class="hl">courbe logarithmique</strong>, pas une simple multiplication.</p>
+        <p>Pour les chats, le même schéma s'applique : un chat d'un an équivaut à environ 15 ans humains, un chat de deux ans à 24 ans, puis chaque année ajoute environ 4 ans humains (tables vétérinaires AAHA/AAFP).</p>
+      </section>
+
+      <section class="conversion">
+        <h2>Tableau de conversion rapide</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">Âge de l'animal</th><th scope="col">Chien (moyen)</th><th scope="col">Chat</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>6 mois</td><td>10 ans</td><td>8 ans</td></tr>
+              <tr><td>1 an</td><td>31 ans</td><td>15 ans</td></tr>
+              <tr><td>2 ans</td><td>42 ans</td><td>24 ans</td></tr>
+              <tr><td>3 ans</td><td>49 ans</td><td>28 ans</td></tr>
+              <tr><td>5 ans</td><td>57 ans</td><td>36 ans</td></tr>
+              <tr><td>8 ans</td><td>64 ans</td><td>48 ans</td></tr>
+              <tr><td>10 ans</td><td>68 ans</td><td>56 ans</td></tr>
+              <tr><td>14 ans</td><td>73 ans</td><td>72 ans</td></tr>
+              <tr><td>16 ans</td><td>75 ans</td><td>80 ans</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Chien : formule ADN (gabarit moyen 10–25 kg). Détail par gabarit sur la page
+          <a href="/age-chien-en-age-humain/">âge d'un chien en âge humain</a> ·
+          table complète chat sur <a href="/age-chat-en-age-humain/">âge d'un chat en âge humain</a>.</p>
+      </section>
+
+      <section class="faq">
+        <h2>Questions fréquentes</h2>
+        <details>
+          <summary>Un an de chien est-il vraiment égal à 7 ans humains ?</summary>
+          <p class="answer">Non. Cette règle est un mythe sans fondement scientifique. En 2020, des chercheurs de l'UC San Diego ont montré, en comparant la méthylation de l'ADN du chien et de l'humain, que les chiens vieillissent très vite au début de leur vie puis de plus en plus lentement : un chien d'un an équivaut déjà à environ 31 ans humains, un chien de 4 ans à environ 53 ans.</p>
+        </details>
+        <details>
+          <summary>Quel âge a un chien de 3 ans en âge humain ?</summary>
+          <p class="answer">Environ 49 ans selon la formule scientifique (16 × ln(3) + 31) — très loin des 21 ans annoncés par le mythe des 7 ans.</p>
+        </details>
+        <details>
+          <summary>Quel âge a un chat de 2 ans en âge humain ?</summary>
+          <p class="answer">Environ 24 ans selon les tables vétérinaires AAHA/AAFP. Ensuite, chaque année de chat ajoute environ 4 ans humains : un chat de 10 ans a environ 56 ans.</p>
+        </details>
+        <details>
+          <summary>Le calcul est-il le même pour tous les chiens ?</summary>
+          <p class="answer">Presque. La formule ADN de référence a été établie sur des Labradors. Comme les grands chiens vieillissent plus vite après 5 ans, le calculateur applique un correctif par gabarit : −10 % pour les petits (&lt; 10 kg), +10 % pour les grands (25–45 kg), +20 % pour les géants (&gt; 45 kg), sur les années au-delà de 5 ans.</p>
+        </details>
+        <details>
+          <summary>Ce calculateur remplace-t-il un vétérinaire ?</summary>
+          <p class="answer">Non. C'est une estimation indicative basée sur des moyennes scientifiques. Chaque animal est unique : consultez votre vétérinaire pour un suivi personnalisé.</p>
+        </details>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Estimation indicative basée sur des moyennes scientifiques. Chaque animal est unique : consultez votre vétérinaire pour un suivi personnalisé.</p>
+      <p class="credits">Âge Réel · Basé sur Wang et al., Cell Systems 2020 (chien) et tables AAHA/AAFP (chat). Calculs 100 % dans ton navigateur : aucune donnée envoyée.</p>
+      <nav aria-label="Pages">
+        <a href="/age-chien-en-age-humain/">Âge chien → humain</a>
+        <a href="/age-chat-en-age-humain/">Âge chat → humain</a>
+        <a href="mailto:contact@age-reel.app">Contact</a>
+      </nav>
+    </footer>
+
+  </div>
+
+  <!-- Emplacement pub 1e — skyscraper desktop uniquement (≥ 1120 px) -->
+  <aside class="ad-sky open" data-ad aria-label="Publicité">
+    <div class="head">
+      <span class="tag">Publicité</span>
+      <button type="button" class="ad-close" data-ad-close title="Fermer la publicité" aria-label="Fermer la publicité">×</button>
+    </div>
+    <div class="slot">
+      <span class="icon" aria-hidden="true">📦</span>
+      <span class="lbl">Espace annonceur</span>
+      <span class="dim">160 × 600</span>
+    </div>
+  </aside>
+
+  <!-- Emplacement pub 1a — bannière mobile sticky, fine et fermable (< 900 px) -->
+  <div class="ad-mobile" data-ad aria-label="Publicité">
+    <span class="tag">Pub</span>
+    <div class="slot"><span aria-hidden="true">📦</span> Espace annonceur · 320 × 50</div>
+    <button type="button" class="ad-close" data-ad-close title="Fermer la publicité" aria-label="Fermer la publicité">×</button>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script type="module" src="/assets/js/app.js"></script>
+</body>
+</html>

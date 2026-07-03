@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Âge d'un chat en âge humain — calculateur vétérinaire (pas le mythe des 7 ans)</title>
+  <meta name="description" content="Quel âge a ton chat en années humaines ? Calcul instantané selon les tables vétérinaires AAHA/AAFP. Un chat d'1 an = 15 ans humains, un chat de 10 ans = 56 ans !">
+  <link rel="canonical" href="https://age-reel.app/age-chat-en-age-humain/">
+  <meta name="theme-color" content="#9B87F5">
+
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/icons/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+
+  <link rel="preload" href="/assets/fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/style.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Âge Réel">
+  <meta property="og:title" content="Âge d'un chat en âge humain — le vrai calcul vétérinaire">
+  <meta property="og:description" content="Un chat d'1 an = 15 ans humains, pas 7. Découvre l'âge réel de ton chat en 10 secondes.">
+  <meta property="og:url" content="https://age-reel.app/age-chat-en-age-humain/">
+  <meta property="og:image" content="https://age-reel.app/assets/icons/og-image.png">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Âge d'un chat en âge humain — le vrai calcul">
+  <meta name="twitter:description" content="Un chat d'1 an = 15 ans humains, pas 7. Fais le calcul pour le tien.">
+  <meta name="twitter:image" content="https://age-reel.app/assets/icons/og-image.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Âge Réel — âge d'un chat en âge humain",
+    "url": "https://age-reel.app/age-chat-en-age-humain/",
+    "description": "Calculateur d'âge de chat en âge humain, basé sur les tables vétérinaires AAHA/AAFP.",
+    "applicationCategory": "UtilityApplication",
+    "operatingSystem": "Any",
+    "inLanguage": "fr",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quel âge a un chat de 2 ans en âge humain ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Un chat de 2 ans a environ 24 ans en âge humain selon les tables vétérinaires AAHA/AAFP : 15 ans à un an, puis 9 ans de plus la deuxième année." }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel âge a un chat de 10 ans en âge humain ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Environ 56 ans : 24 ans à 2 ans, puis +4 ans humains par année de chat supplémentaire (24 + 8 × 4 = 56)." }
+      },
+      {
+        "@type": "Question",
+        "name": "Le mythe « 1 an = 7 ans » vaut-il pour les chats ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Non. Comme les chiens, les chats vieillissent très vite au début : un chaton d'un an équivaut déjà à un adolescent de 15 ans, et un chat de 2 ans à un adulte de 24 ans. Ensuite le rythme ralentit à environ 4 ans humains par année de chat." }
+      },
+      {
+        "@type": "Question",
+        "name": "À partir de quel âge un chat est-il senior ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "On considère généralement un chat comme senior vers 11 ans (environ 60 ans humains) et comme gériatrique à partir de 15 ans (76 ans humains et plus)." }
+      },
+      {
+        "@type": "Question",
+        "name": "Un chat d'intérieur vieillit-il différemment d'un chat d'extérieur ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Le calcul d'équivalence est le même, mais les chats d'extérieur ont statistiquement une espérance de vie plus courte (accidents, maladies). Un chat d'intérieur vit souvent 15 à 20 ans, parfois plus." }
+      },
+      {
+        "@type": "Question",
+        "name": "Mon chat a 20 ans : quel âge en âge humain ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Environ 96 ans en âge humain — un record de longévité qui mérite le respect ! Certains chats dépassent même les 100 ans équivalents." }
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-species="cat" data-preset-species="cat">
+  <div class="container">
+
+    <header class="site-header">
+      <a class="brand" href="/"><span class="paw" aria-hidden="true">🐾</span><span class="brand-name">Âge Réel</span></a>
+      <h1 class="baseline">L'âge de ton chat en âge humain — selon les vétérinaires, pas le mythe des 7 ans</h1>
+    </header>
+
+    <main>
+      <div id="app">
+        <noscript>
+          <p class="nojs-note">Ce calculateur a besoin de JavaScript pour fonctionner en temps réel.
+          Pas de panique : le tableau de conversion complet est juste en dessous. 🐾</p>
+        </noscript>
+      </div>
+
+      <section class="explainer">
+        <h2>Pourquoi 1 an de chat ≠ 7 ans humains ?</h2>
+        <p>Le mythe des « 7 ans » ne fonctionne pas plus pour les chats que pour les chiens. Les associations vétérinaires américaines <strong>AAHA et AAFP</strong> ont établi une équivalence bien plus fidèle à la biologie féline.</p>
+        <p>Un chaton grandit à toute vitesse : à <strong>1 an, il équivaut déjà à 15 ans humains</strong>, et à 2 ans, à 24 ans. Ensuite, le rythme se stabilise : chaque année de chat ajoute environ <strong class="hl">4 ans humains</strong>. Un chat de 10 ans a donc 56 ans, pas 70 !</p>
+        <p>Les mêmes travaux de méthylation de l'ADN qui ont cassé le mythe chez le chien (UC San Diego, 2020) confirment ce schéma : vieillissement très rapide au début, puis de plus en plus lent.</p>
+      </section>
+
+      <section class="conversion">
+        <h2>Tableau : âge du chat → âge humain</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">Âge du chat</th><th scope="col">Âge humain</th><th scope="col">Étape de vie</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>6 mois</td><td>8 ans</td><td>Chaton</td></tr>
+              <tr><td>1 an</td><td>15 ans</td><td>Jeune adulte</td></tr>
+              <tr><td>2 ans</td><td>24 ans</td><td>Jeune adulte</td></tr>
+              <tr><td>3 ans</td><td>28 ans</td><td>Adulte</td></tr>
+              <tr><td>4 ans</td><td>32 ans</td><td>Adulte</td></tr>
+              <tr><td>5 ans</td><td>36 ans</td><td>Adulte</td></tr>
+              <tr><td>6 ans</td><td>40 ans</td><td>Adulte</td></tr>
+              <tr><td>8 ans</td><td>48 ans</td><td>Adulte</td></tr>
+              <tr><td>10 ans</td><td>56 ans</td><td>Adulte</td></tr>
+              <tr><td>12 ans</td><td>64 ans</td><td>Senior</td></tr>
+              <tr><td>14 ans</td><td>72 ans</td><td>Senior</td></tr>
+              <tr><td>16 ans</td><td>80 ans</td><td>Gériatrique</td></tr>
+              <tr><td>18 ans</td><td>88 ans</td><td>Gériatrique</td></tr>
+              <tr><td>20 ans</td><td>96 ans</td><td>Gériatrique</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Valeurs arrondies, issues des tables vétérinaires AAHA/AAFP.
+          Tu as un chien ? Voir <a href="/age-chien-en-age-humain/">l'âge d'un chien en âge humain</a>.</p>
+      </section>
+
+      <section class="faq">
+        <h2>Questions fréquentes</h2>
+        <details>
+          <summary>Quel âge a un chat de 2 ans en âge humain ?</summary>
+          <p class="answer">Environ 24 ans selon les tables vétérinaires AAHA/AAFP : 15 ans à un an, puis 9 ans de plus la deuxième année.</p>
+        </details>
+        <details>
+          <summary>Quel âge a un chat de 10 ans en âge humain ?</summary>
+          <p class="answer">Environ 56 ans : 24 ans à 2 ans, puis +4 ans humains par année de chat supplémentaire (24 + 8 × 4 = 56).</p>
+        </details>
+        <details>
+          <summary>Le mythe « 1 an = 7 ans » vaut-il pour les chats ?</summary>
+          <p class="answer">Non. Comme les chiens, les chats vieillissent très vite au début : un chaton d'un an équivaut déjà à un adolescent de 15 ans, un chat de 2 ans à un adulte de 24 ans. Ensuite le rythme ralentit à environ 4 ans humains par année de chat.</p>
+        </details>
+        <details>
+          <summary>À partir de quel âge un chat est-il senior ?</summary>
+          <p class="answer">On considère généralement un chat comme senior vers 11 ans (environ 60 ans humains) et comme gériatrique à partir de 15 ans (76 ans humains et plus).</p>
+        </details>
+        <details>
+          <summary>Un chat d'intérieur vieillit-il différemment d'un chat d'extérieur ?</summary>
+          <p class="answer">Le calcul d'équivalence est le même, mais les chats d'extérieur ont statistiquement une espérance de vie plus courte (accidents, maladies). Un chat d'intérieur vit souvent 15 à 20 ans, parfois plus.</p>
+        </details>
+        <details>
+          <summary>Mon chat a 20 ans : quel âge en âge humain ?</summary>
+          <p class="answer">Environ 96 ans en âge humain — un record de longévité qui mérite le respect ! 🏆</p>
+        </details>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Estimation indicative basée sur des moyennes scientifiques. Chaque animal est unique : consultez votre vétérinaire pour un suivi personnalisé.</p>
+      <p class="credits">Âge Réel · Basé sur Wang et al., Cell Systems 2020 (chien) et tables AAHA/AAFP (chat). Calculs 100 % dans ton navigateur : aucune donnée envoyée.</p>
+      <nav aria-label="Pages">
+        <a href="/">Accueil</a>
+        <a href="/age-chien-en-age-humain/">Âge chien → humain</a>
+        <a href="mailto:contact@age-reel.app">Contact</a>
+      </nav>
+    </footer>
+
+  </div>
+
+  <!-- Emplacement pub 1e — skyscraper desktop uniquement (≥ 1120 px) -->
+  <aside class="ad-sky open" data-ad aria-label="Publicité">
+    <div class="head">
+      <span class="tag">Publicité</span>
+      <button type="button" class="ad-close" data-ad-close title="Fermer la publicité" aria-label="Fermer la publicité">×</button>
+    </div>
+    <div class="slot">
+      <span class="icon" aria-hidden="true">📦</span>
+      <span class="lbl">Espace annonceur</span>
+      <span class="dim">160 × 600</span>
+    </div>
+  </aside>
+
+  <!-- Emplacement pub 1a — bannière mobile sticky, fine et fermable (< 900 px) -->
+  <div class="ad-mobile" data-ad aria-label="Publicité">
+    <span class="tag">Pub</span>
+    <div class="slot"><span aria-hidden="true">📦</span> Espace annonceur · 320 × 50</div>
+    <button type="button" class="ad-close" data-ad-close title="Fermer la publicité" aria-label="Fermer la publicité">×</button>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script type="module" src="/assets/js/app.js"></script>
+</body>
+</html>
